@@ -7,8 +7,7 @@
 		<meta http-equiv="X-UA-Compatible" content="IE=edge">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta name="description" content="Explore a wide range of Diwali special collection of elegant furniture for the living room, outdoor, patios and more. Best in quality and superior craftsmanship">
-		<meta name="keywords" content="">
-		
+		<meta name="keywords" content="furniture store in hyderabad,best furniture store in hyderabad,furniture shop hyderabad,best furniture shops in hyderabad,Premium furniture store,sofa set for living room,leather sofa set,recliner sofa set,sofa sets in hyderabad,living room sofa,sofas in hyderabad,Best sofas in hyderabad,best sofa set in hyderabad,leather sofas in hyderabad,premium sofas,buy sofa set,premium leather sofa,buy 3 seater sofa,buy leather sofa,durable leather sofa,durable sofa set,elegant sofas,Premium furniture store,sofa set for living room,leather sofa set,recliner sofa set,sofa sets in hyderabad,living room sofa,sofas in hyderabad,Best sofas in hyderabad,best sofa set in hyderabad,leather sofas in hyderabad,premium sofas,buy sofa set,premium leather sofa,buy 3 seater sofa,buy leather sofa,durable leather sofa,durable sofa set,elegant sofas">
 		<!-- ========== Page Title ========== -->
 		<title>India's largest and Best Furniture Showroom in Hyderabad</title>
 		<!-- ========== Favicon Icon ========== -->
@@ -21,7 +20,7 @@
 		<link href="https://furnitureworldindia.com/premiumfurniturestore/assets/css/magnific-popup.css" rel="stylesheet" />
 		<link href="https://furnitureworldindia.com/premiumfurniturestore/assets/css/owl.carousel.min.css" rel="stylesheet" />
 		<link href="https://furnitureworldindia.com/premiumfurniturestore/assets/css/owl.theme.default.min.css" rel="stylesheet" />
-		<link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
 		<link href="https://furnitureworldindia.com/premiumfurniturestore/assets/css/bootsnav.css" rel="stylesheet" />
 		<link href="https://furnitureworldindia.com/premiumfurniturestore/style.css" rel="stylesheet">
 		<link href="https://furnitureworldindia.com/premiumfurniturestore/assets/css/responsive.css" rel="stylesheet" />
@@ -124,39 +123,40 @@
 											<div class="col-md-12">
 												<div class="row">
 													<div class="form-group">
-														<input class="form-control" id="name" name="name" placeholder="Name" type="text">
-														<span class="alert-error"></span>
+														<input class="form-control" id="name" name="name" placeholder="Name" type="text" required>
+														<span class="alert-error" id="name-info"></span>
 													</div>
 												</div>
 											</div>
 											<div class="col-md-12">
 												<div class="row">
 													<div class="form-group">
-														<input class="form-control" id="email" name="email" placeholder="Email*" type="email">
-														<span class="alert-error"></span>
+														<input class="form-control" id="email" name="email" placeholder="Email*" type="email" required>
+														<span class="alert-error" id="email-info"></span>
 													</div>
 												</div>
 											</div>
 											<div class="col-md-12">
 												<div class="row">
 													<div class="form-group">
-														<input class="form-control" id="phone" name="phone" placeholder="Phone" type="text">
-														<span class="alert-error"></span>
+														<input class="form-control" id="phone" name="phone" placeholder="Phone*" type="text" maxlength="10" pattern="[6789][0-9]{9}" required>
+														<span class="alert-error" id="phone-info"></span>
 													</div>
 												</div>
 											</div>
 											<div class="col-md-12">
 												<div class="row">
 													<div class="form-group">
-														<input class="form-control" placeholder="Occupation*" id="desig" name="desig" type="text">
-														<span class="alert-error"></span>
+														<input class="form-control" id="desig" name="occupation" placeholder="Occupation*" type="text" required>
+														<span class="alert-error" id="desig-info"></span>
 													</div>
 												</div>
 											</div>
 											<div class="col-md-12">
 												<div class="row">
-													<div class="form-group comments">
-														<textarea class="form-control" id="comments" name="comments" placeholder="Message"></textarea>
+													<div class="form-group">
+														<textarea class="form-control" id="comments" name="comments" placeholder="Message*" type="text" maxlength="100" required></textarea>
+														<span class="alert-error" id="comments-info"></span>
 													</div>
 												</div>
 											</div>
@@ -217,10 +217,10 @@
 						<div class="row">
 							<!-- Start Single Item -->
 							<div class="single-item">
-								<div class="col-md-6 thumb wow animate__animated animate__slideInLeft">
+								<div class="col-md-7 thumb wow animate__animated animate__slideInLeft">
 									<img src="assets/img/european-leather-furniture.png" alt="Thumb" class="img-fluid" title="European leather Furniture">
 								</div>
-								<div class="col-md-6 info text-left text-sm-center center-block wow animate__animated animate__slideInRight">
+								<div class="col-md-5 info text-left text-sm-center center-block wow animate__animated animate__slideInRight">
 									<h3>Make a mark with exclusively shipped in <br class="no-br"/><strong>European leather Furniture</strong></h3>
 								</div>
 							</div>
@@ -228,20 +228,20 @@
 							
 							<!-- Start Single Item -->
 							<div class="single-item">
-								<div class="col-md-6 info text-left text-sm-center center-block wow animate__animated animate__slideInLeft">
+								<div class="col-md-5 info text-left text-sm-center center-block wow animate__animated animate__slideInLeft">
 									<h3>Spaces come alive with the widest range of  <br class="no-br"/><strong>Contemporary furniture</strong></h3>
 								</div>
-								<div class="col-md-6 thumb wow animate__animated animate__slideInRight">
+								<div class="col-md-7 thumb wow animate__animated animate__slideInRight">
 									<img src="assets/img/contemporary-furniture.png" alt="Thumb" class="img-fluid" title="Contemporary furniture">
 								</div>
 							</div>
 							<!-- End Single Item -->
 							<!-- Start Single Item -->
 							<div class="single-item">
-								<div class="col-md-6 thumb wow animate__animated animate__slideInLeft">
+								<div class="col-md-7 thumb wow animate__animated animate__slideInLeft">
 									<img src="assets/img/classic-furniture.png" alt="Thumb" class="img-fluid" title="classic-furniture">
 								</div>
-								<div class="col-md-6 info text-left text-sm-center center-block wow animate__animated animate__slideInRight">
+								<div class="col-md-5 info text-left text-sm-center center-block wow animate__animated animate__slideInRight">
 									<h3>Elegance that’s timeless <br class="no-br"/><strong>Finely crafted classic furniture</strong></h3>
 								</div>
 							</div>
@@ -249,32 +249,41 @@
 							
 							<!-- Start Single Item -->
 							<div class="single-item">
-								<div class="col-md-6 info text-left text-sm-center center-block wow animate__animated animate__slideInLeft">
-									<h3>A Picture-perfect setting <br class="no-br"/><strong>Home theatre furniture</strong></h3>
+								<div class="col-md-5 info text-left text-sm-center center-block wow animate__animated animate__slideInLeft">
+									<h3>A Picture-perfect setting <br class="no-br"/><strong>Range of Recliners</strong></h3>
 								</div>
-								<div class="col-md-6 thumb wow animate__animated animate__slideInRight">
-									<img src="assets/img/home-theatre-furniture.png" alt="Thumb" class="img-fluid" title="Home theatre furniture">
+								<div class="col-md-7 thumb wow animate__animated animate__slideInRight">
+									<img src="assets/img/home-theatre-furniture.png" alt="Thumb" class="img-fluid" title="Range of Recliners">
 								</div>
 							</div>
 							<!-- End Single Item -->
 							<!-- Start Single Item -->
 							<div class="single-item">
-								<div class="col-md-6 thumb wow animate__animated animate__slideInLeft">
-									<img src="assets/img/garden-furniture.png" alt="Thumb" class="img-fluid" title="Garden furniture">
+								<div class="col-md-7 thumb wow animate__animated animate__slideInLeft">
+									<img src="assets/img/dining-furniture.png" alt="Thumb" class="img-fluid" title="Dining Furniture">
 								</div>
-								<div class="col-md-6 info text-left text-sm-center center-block wow animate__animated animate__slideInRight">
+								<div class="col-md-5 info text-left text-sm-center center-block wow animate__animated animate__slideInRight">
+									<h3>Recipe for refinement <br class="no-br"/><strong>Dining Range</strong></h3>
+								</div>
+							</div>
+							<!-- End Single Item -->
+							<div class="single-item">
+								<div class="col-md-5 info text-left text-sm-center center-block wow animate__animated animate__slideInleft">
 									<h3>Design fabulous outdoors with  <br class="no-br"/><strong>Exquisite Garden furniture </strong></h3>
+								</div>
+								<div class="col-md-7 thumb wow animate__animated animate__slideInRight">
+									<img src="assets/img/garden-furniture.png" alt="Thumb" class="img-fluid" title="Garden furniture">
 								</div>
 							</div>
 							<!-- End Single Item -->
 							
 							<!-- Start Single Item -->
 							<div class="single-item">
-								<div class="col-md-6 info center-block wow animate__animated animate__slideInLeft">
-									<h3>Efficient designs that work for all <br class="no-br"/><strong>office furniture range</strong></h3>
-								</div>
-								<div class="col-md-6 thumb wow animate__animated animate__slideInRight">
+								<div class="col-md-7 thumb wow animate__animated animate__slideInLeft">
 									<img src="assets/img/office-furniture.png" alt="Thumb" class="img-fluid" title="Office furniture">
+								</div>
+								<div class="col-md-5 info center-block wow animate__animated animate__slideInRight">
+									<h3>Efficient designs that work for all <br class="no-br"/><strong>office furniture range</strong></h3>
 								</div>
 							</div>
 							<!-- End Single Item -->
