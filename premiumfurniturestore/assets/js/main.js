@@ -374,7 +374,6 @@
 						$("#submit").attr("disabled", false);
 					}
 				});
-				
 			}
 			
 		});
