@@ -385,8 +385,8 @@ input {
 }
 
 .btn-sm {
-	padding: 8px 35px;
-	font-size: 12px;
+    padding: 1px 16px;
+    font-size: 10px;
 }
 
 .btn.btn-sm-pro {
