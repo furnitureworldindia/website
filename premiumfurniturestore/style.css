@@ -222,7 +222,9 @@ input {
 .bg-gray {
 	background-color: #e6e6e6;
 }
-
+.bg-offwhite {
+	background-color: #fffeee;
+}
 .bg-theme-small {
 	background-color: #edf5ff;
 }
