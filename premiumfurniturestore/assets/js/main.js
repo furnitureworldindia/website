@@ -336,10 +336,10 @@
 				$("#phone-info").html("You must enter Phone number");
 				var error = true;
 			}
-			if(!$("#desig").val()) {
+			/*if(!$("#desig").val()) {
 				$("#desig-info").html("Please fill all fields!");
 				var error = true;
-			}
+			}*/
 			
 			if(!$("#comments").val()) {
 				$("#comments-info").html("Please fill all fields!");
@@ -354,7 +354,7 @@
 				jQuery.ajax({
 					url: "https://script.google.com/macros/s/AKfycbzdZYde_a8L75wNP3ojjZ0OotnSgrAlMWnegN7GpWRBXOb0GlhiWlCCgrRIfJew8Mbd/exec",
 					type: "POST",
-					data:'name='+$("#name").val()+'&email='+$("#email").val()+'&phone='+$("#phone").val()+'&occupation='+$("#desig").val()+'&comments='+$("#comments").val(),
+					data:'name='+$("#name").val()+'&email='+$("#email").val()+'&phone='+$("#phone").val()+'&comments='+$("#comments").val(),
 					
 					//response: dataString,
 					success:function(data){
