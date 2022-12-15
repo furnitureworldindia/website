@@ -347,10 +347,10 @@
 				$("#comments-info").html("Please fill all fields!");
 				var error = true;
 			}
-			/*if(response.length == 0){
+			if(response.length == 0){
 			$("#captcha-info").html("please verify your not a robot");
 			var error = true;
-			}*/
+			}
 			
 			if (error == false)
 			{//alert('33');
