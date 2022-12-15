@@ -358,8 +358,8 @@
 				$("#submit").attr("disabled", true);
 				// alert("success");
 				jQuery.ajax({
-					//url: "https://script.google.com/macros/s/AKfycbyCGfkCC2nifrEbVdQtRKw1gWqwvdlJZej_-rnVE4OmREjCJje7uoX0XjZjpPNEkNlhQA/exec",
-					url:"https://furnitureworldindia.com/kitchensalesDec22/process.php",
+					url: "https://script.google.com/macros/s/AKfycbyCGfkCC2nifrEbVdQtRKw1gWqwvdlJZej_-rnVE4OmREjCJje7uoX0XjZjpPNEkNlhQA/exec",
+					//url:"https://furnitureworldindia.com/kitchensalesDec22/process.php",
 					type: "POST",
 					data:'Name='+$("#name").val()+'&Email='+$("#email").val()+'&PhoneNumber='+$("#phone").val()+'&Comments='+$("#comments").val(),
 					
