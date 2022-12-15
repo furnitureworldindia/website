@@ -312,7 +312,7 @@
         $('.contact-form').click(function(e) {
 			e.preventDefault();
 		    var error = false;
-			var response =grecaptcha.getResponse();
+			//var response =grecaptcha.getResponse();
 			
 			if(!$("#name").val().match(/^[a-zA-Z\s]+$/)) {
 				$("#name-info").html("You must enter your name");
