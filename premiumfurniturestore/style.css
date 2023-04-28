@@ -170,7 +170,9 @@ a {
 b, strong {
 	font-weight: 900;
 }
-
+.bg{
+	background: #c2d9e7;
+}
 .btn.active, .btn:active {
 	background-image: inherit !important;
 }
