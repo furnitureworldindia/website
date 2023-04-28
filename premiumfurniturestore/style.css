@@ -478,27 +478,27 @@ input {
 }
 
 .btn-theme {
-	background-color: #ff5a6e;
+	background-color: #c00d0d;
 	color: #ffffff !important;
-	border: 2px solid #ff5a6e;
+	border: 2px solid #c00d0d;
 }
 
 .btn-theme.border {
 	background-color: transparent;
 	color: #ff5a6e !important;
-	border: 2px solid #ff5a6e;
+	border: 2px solid #c00d0d;
 }
 
 .btn-theme.border:hover {
 	background-color: #ff5a6e;
 	color: #ffffff !important;
-	border: 2px solid #ff5a6e;
+	border: 2px solid #c00d0d;
 }
 
 .btn-theme.effect:hover, 
 .btn-theme.effect:focus {
 	background: #ff5a6e none repeat scroll 0 0;
-	border: 2px solid #ff5a6e;
+	border: 2px solid #c00d0d;
 	color: #ffffff;
 }
 
