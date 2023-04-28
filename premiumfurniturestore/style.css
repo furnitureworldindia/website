@@ -1083,7 +1083,7 @@ body,
 	top: 0;
 	width: 100%;
 	z-index: -1;
-	border:1px solid #c00d0d;
+	border:1px solid #003d59;
 }
 
 .banner-area.shadow.dark .form-info::after {
