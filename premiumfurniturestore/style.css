@@ -170,9 +170,7 @@ a {
 b, strong {
 	font-weight: 900;
 }
-.bg{
-	background: #c2d9e7;
-}
+
 .btn.active, .btn:active {
 	background-image: inherit !important;
 }
@@ -202,6 +200,20 @@ input {
 	border-radius: inherit;
 	box-shadow: inherit;
 	min-height: 40px;
+}
+.src14{
+   box-shadow: 0 11px 20px rgb(123 149 162/15%);
+    line-height: 26px;
+    padding: 30px;
+    border-radius: 8px 8px 8px 40px;
+    margin-top: 30px;
+    position: relative;
+    text-align: center;
+    background: #c2d9e7;
+    border-bottom: 4px solid #F44336;
+}
+.bg{
+	background: #c2d9e7;
 }
 /* Default CSS */
 .container-half {
@@ -478,27 +490,27 @@ input {
 }
 
 .btn-theme {
-	background-color: #c00d0d;
+	background-color: #ff5a6e;
 	color: #ffffff !important;
-	border: 2px solid #c00d0d;
+	border: 2px solid #ff5a6e;
 }
 
 .btn-theme.border {
 	background-color: transparent;
 	color: #ff5a6e !important;
-	border: 2px solid #c00d0d;
+	border: 2px solid #ff5a6e;
 }
 
 .btn-theme.border:hover {
 	background-color: #ff5a6e;
 	color: #ffffff !important;
-	border: 2px solid #c00d0d;
+	border: 2px solid #ff5a6e;
 }
 
 .btn-theme.effect:hover, 
 .btn-theme.effect:focus {
 	background: #ff5a6e none repeat scroll 0 0;
-	border: 2px solid #c00d0d;
+	border: 2px solid #ff5a6e;
 	color: #ffffff;
 }
 
@@ -807,12 +819,12 @@ nav.navbar.bootsnav.sticked .attr-nav.social li {
 /* ============================================================== 
 	# Banner 
 =================================================================== */
-body, 
+/*body, 
 .banner-area, 
 .banner-area div {
-	height: 100%;
+	height: 100%;*/
 }
-
+*/
 .banner-area.auto-height, 
 .banner-area.auto-height div {
 	height: auto;
@@ -888,7 +900,7 @@ body,
 }
 
 .banner-area a {
-	margin-right: 5px;
+	margin-right: 0px;
 }
 
 .banner-area.text-center a {
@@ -1083,7 +1095,7 @@ body,
 	top: 0;
 	width: 100%;
 	z-index: -1;
-	border:1px solid #003d59;
+	border:1px solid #c00d0d;
 }
 
 .banner-area.shadow.dark .form-info::after {
@@ -1106,7 +1118,7 @@ body,
 }
 
 .banner-area .form-info button {
-	background: #c00d0d  none repeat scroll 0 0;
+	background: #ff5a6e none repeat scroll 0 0;
 	border: medium none;
 	-webkit-border-radius: 5px;
 	-moz-border-radius: 5px;
@@ -4065,14 +4077,6 @@ footer.color-yellow .footer-bottom p a {
 .rotate {
   transform: rotate(90deg);
 }
-.src14{
-   box-shadow: 0 11px 20px rgb(123 149 162/15%);
-    line-height: 26px;
-    padding: 30px;
-    border-radius: 8px 8px 8px 40px;
-    margin-top: 30px;
-    position: relative;
-    text-align: center;
-    background: #c2d9e7 ;
-    border-bottom: 4px solid #F44336;
+.container-fluid{
+padding-left: 0px;
 }
