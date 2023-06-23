@@ -210,7 +210,7 @@ input {
     position: relative;
     text-align: center;
     background: #c2d9e7;
-    border-bottom: 4px solid #F44336;
+    border-bottom: 4px solid #c3161c;
 }
 .bg{
 	background: #c2d9e7;
@@ -1118,7 +1118,7 @@ nav.navbar.bootsnav.sticked .attr-nav.social li {
 }
 
 .banner-area .form-info button {
-	background: #ff5a6e none repeat scroll 0 0;
+	background: #c3161c none repeat scroll 0 0;
 	border: medium none;
 	-webkit-border-radius: 5px;
 	-moz-border-radius: 5px;
