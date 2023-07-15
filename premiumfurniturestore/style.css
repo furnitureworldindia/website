@@ -209,11 +209,11 @@ input {
     margin-top: 30px;
     position: relative;
     text-align: center;
-    background: #c2d9e7;
+    background: #62473e;
     border-bottom: 4px solid #c3161c;
 }
 .bg{
-	background: #c2d9e7;
+	background: #62473e;
 }
 /* Default CSS */
 .container-half {
@@ -4079,4 +4079,7 @@ footer.color-yellow .footer-bottom p a {
 }
 .container-fluid{
 padding-left: 0px;
+}
+.alert-error {
+	color:#fff;
 }
