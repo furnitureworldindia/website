@@ -336,8 +336,8 @@
 				$("#phone-info").html("You must enter Phone number");
 				var error = true;
 			}
-			/*if(!$("#desig").val()) {
-				$("#desig-info").html("Please fill all fields!");
+			if(!$("#location").val()) {
+				$("#location-info").html("Please fill all fields!");
 				var error = true;
 			}*/
 			
@@ -355,7 +355,7 @@
 					url: "https://script.google.com/macros/s/AKfycbzdZYde_a8L75wNP3ojjZ0OotnSgrAlMWnegN7GpWRBXOb0GlhiWlCCgrRIfJew8Mbd/exec",
 					type: "POST",
 					//data:'name='+$("#name").val()+'&email='+$("#email").val()+'&phone='+$("#phone").val()+'&comments='+$("#comments").val(),
-					data:'name='+$("#name").val()+'&email='+$("#email").val()+'&phone='+$("#phone").val()+'&comments='+$("#comments").val()+'&Source='+$("#utm_source").val()+'&Medium='+$("#utm_medium").val()+'&Campaign='+$("#utm_campaign").val(),
+					data:'name='+$("#name").val()+'&email='+$("#email").val()+'&phone='+$("#phone").val()+'&location='+$("#location").val()+'&comments='+$("#comments").val()+'&Source='+$("#utm_source").val()+'&Medium='+$("#utm_medium").val()+'&Campaign='+$("#utm_campaign").val(),
 					
 					//response: dataString,
 					success:function(data){
