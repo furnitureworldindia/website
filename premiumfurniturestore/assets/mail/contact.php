@@ -12,7 +12,8 @@ if (!defined("PHP_EOL")) define("PHP_EOL", "\r\n");
 $name     = $_POST['name'];
 $email    = $_POST['email'];
 $phone     = $_POST['phone'];
-$desig = $_POST['desig'];
+//$desig = $_POST['desig'];
+$location = $_POST['location'];
 $comments = $_POST['comments'];
 
 if(trim($name) == '') {
@@ -27,7 +28,7 @@ if(trim($name) == '') {
 } else if(trim($phone) == '') {
 	echo '<div class="alert alert-error">Please fill all fields!</div>';
 	exit();
-}else if(trim($desig) == '') {
+}else if(trim($location) == '') {
 	echo '<div class="alert alert-error">Please fill all fields!</div>';
 	exit();
 }
