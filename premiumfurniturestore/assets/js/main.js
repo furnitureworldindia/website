@@ -320,10 +320,10 @@
 				$("#name-info").html("You must enter your name");
 				var error = true;
 			}
-			/*if(!$("#email").val().match(/^([\w-\.]+@([\w-]+\.)+[\w-]{2,4})?$/)) {
+			if(!$("#email").val().match(/^([\w-\.]+@([\w-]+\.)+[\w-]{2,4})?$/)) {
 				$("#email-info").html("You must enter a valid email address");
 				var error = true;
-			}*/
+			}
 			if(!$("#email").val()) {
 				$("#email-info").html("You must enter email address");
 				var error = true;
@@ -339,7 +339,7 @@
 			if(!$("#location").val()) {
 				$("#location-info").html("Please fill all fields!");
 				var error = true;
-			}*/
+			}
 			
 			if(!$("#comments").val()) {
 				$("#comments-info").html("Please fill all fields!");
