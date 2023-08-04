@@ -2217,13 +2217,13 @@ nav.navbar.bootsnav.sticked .attr-nav.social li {
 	font-family: "Font Awesome 5 Free";
 	font-size: 12px;
 	font-weight: 600;
-	height: 25px;
+	height: 16px;
 	left: 0;
 	line-height: 22px;
 	position: absolute;
 	text-align: center;
 	top: 0;
-	width: 25px;
+	width: 16px;
 }
 
 .work-list-area .info ul li:last-child {
