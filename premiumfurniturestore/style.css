@@ -1095,7 +1095,7 @@ nav.navbar.bootsnav.sticked .attr-nav.social li {
 	top: 0;
 	width: 100%;
 	z-index: -1;
-	border:1px solid #c00d0d;
+	/*border:1px solid #c00d0d;*/
 }
 
 .banner-area.shadow.dark .form-info::after {
