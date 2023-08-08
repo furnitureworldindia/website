@@ -213,6 +213,9 @@ input {
     border-bottom: 2px solid #f2e8e5;
     border-radius: 0px 0px 20px 20px;
 }
+.src1 h3{
+	font-weight:600 !important;
+}
 .bg{
 	background: #62473e;
 }
