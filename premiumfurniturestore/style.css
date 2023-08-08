@@ -210,7 +210,8 @@ input {
     position: relative;
     text-align: center;
     background: #62473e;
-    border-bottom: 4px solid #f2e8e5;
+    border-bottom: 2px solid #f2e8e5;
+    border-radius: 0px 0px 20px 20px;
 }
 .bg{
 	background: #62473e;
