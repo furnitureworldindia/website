@@ -405,6 +405,7 @@
 
   .banner-area.content-double .double-items .thumb {
     display: block;
+     margin-top: 36px;
   }
 
   .banner-area .form-info {
