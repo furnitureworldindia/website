@@ -4109,7 +4109,9 @@ padding-left: 0px;
     transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
     transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s,-webkit-box-shadow ease-in-out .15s;
 }
-
+.whatsapp-icon {
+    margin-top: 16px;
+}
 .whatsapp_float {
     position: fixed;
     width: 60px;
