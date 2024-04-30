@@ -4083,6 +4083,7 @@ footer.color-yellow .footer-bottom p a {
 }
 .container-fluid{
 padding-left: 0px;
+	padding-right:0px;
 }
 .alert-error {
 	color:#fff;
