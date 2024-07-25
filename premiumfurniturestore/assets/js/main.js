@@ -364,7 +364,7 @@
 						setTimeout(function() {
 							$('#message').fadeOut("slow");
 							window.location.href = "https://furnitureworldindia.com/premiumfurniturestore/success.html";
-						}, 10000000 );
+						}, 10000 );
 				
 						$(".contact-form")[0].reset();
 						$("#submit").html("Send Message");
