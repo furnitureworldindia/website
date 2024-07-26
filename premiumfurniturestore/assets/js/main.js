@@ -353,7 +353,7 @@
 				// alert("success");
 				jQuery.ajax({
 					//url: "https://script.google.com/macros/s/AKfycbzdZYde_a8L75wNP3ojjZ0OotnSgrAlMWnegN7GpWRBXOb0GlhiWlCCgrRIfJew8Mbd/exec",
-                                        url:"https://script.google.com/macros/s/AKfycbzBrosS7edyBx6qkZ06OxhO6U2NNMXl1521-0Vos0AmVpvVF0I4A8Q6ZMUMVEyzRWe3/exec",
+                                        url: "https://script.google.com/macros/s/AKfycbzBrosS7edyBx6qkZ06OxhO6U2NNMXl1521-0Vos0AmVpvVF0I4A8Q6ZMUMVEyzRWe3/exec",
 					type: "POST",
 					//data:'name='+$("#name").val()+'&email='+$("#email").val()+'&phone='+$("#phone").val()+'&comments='+$("#comments").val(),
 					data:'name='+$("#name").val()+'&email='+$("#email").val()+'&phone='+$("#phone").val()+'&location='+$("#location").val()+'&comments='+$("#comments").val()+'&Source='+$("#utm_source").val()+'&Medium='+$("#utm_medium").val()+'&Campaign='+$("#utm_campaign").val(),
