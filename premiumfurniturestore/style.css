@@ -1119,7 +1119,7 @@ nav.navbar.bootsnav.sticked .attr-nav.social li {
 .banner-area .form-info h2 span {
 	color: #c00d0d;
 	font-weight: 900;
- background: -webkit-linear-gradient(90deg, #ff9933, #ffffff, #138808);
+ background: -webkit-linear-gradient(90deg, #138808, #ffffff, #ff9933 );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
