@@ -47,7 +47,7 @@ if(get_magic_quotes_gpc()) {
 // Example $address = "joe.doe@yourdomain.com";
 
 //$address = "example@themeforest.net";
-$address = "vamshi@whitethoughts.in";
+$address = "marcom@furnitureworldindia.com";
 
 
 // Configuration option.
