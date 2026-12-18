@@ -312,7 +312,7 @@
 			e.preventDefault();
 		    var error = false;
 			
-			if(!$("#name").val().match(/^[a-zA-Z\s]+$/)) {
+			if(!$("#name").val().match(/^[a-zA-Z\s.'-]+$/)) {
 				$("#name-info").html("You must enter your name");
 				var error = true;
 			}						
@@ -352,10 +352,10 @@
 				$("#submit").attr("disabled", true);
 				// alert("success");
 				jQuery.ajax({
-					url: "https://script.google.com/macros/s/AKfycbzFMo9Je3qfWMRcyz3BP9YPrCr2suTuiY-EnDJBq-xEJ797P9-6TaAthJhctuatgD-N/exec",
+					url: "https://api.web3forms.com/submit",
 					type: "POST",
 					//data:'name='+$("#name").val()+'&email='+$("#email").val()+'&phone='+$("#phone").val()+'&comments='+$("#comments").val(),
-					data:'name='+$("#name").val()+'&email='+$("#email").val()+'&phone='+$("#phone").val()+'&location='+$("#location").val()+'&comments='+$("#comments").val()+'&Source='+$("#utm_source").val()+'&Medium='+$("#utm_medium").val()+'&Campaign='+$("#utm_campaign").val(),
+					data:'access_key=bd4972ed-e0e3-4393-b82c-6d9d7668d0c1&subject=New+enquiry+-+Furniture+World+website&name='+$("#name").val()+'&email='+$("#email").val()+'&phone='+$("#phone").val()+'&location='+$("#location").val()+'&comments='+$("#comments").val()+'&Source='+$("#utm_source").val()+'&Medium='+$("#utm_medium").val()+'&Campaign='+$("#utm_campaign").val(),
 					
 					//response: dataString,
 					success:function(data){
