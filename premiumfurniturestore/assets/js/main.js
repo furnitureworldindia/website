@@ -310,9 +310,10 @@
 		================================================== */
         $('.contact-form').click(function(e) {
 			e.preventDefault();
+			$(".alert-error").html("");
 		    var error = false;
 			
-			if(!$("#name").val().match(/^[a-zA-Z\s.'-]+$/)) {
+			if(!$("#name").val().trim()) {
 				$("#name-info").html("You must enter your name");
 				var error = true;
 			}						
